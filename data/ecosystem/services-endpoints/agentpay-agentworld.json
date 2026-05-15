@@ -1,7 +1,7 @@
 {
-  "name": "AgentPay — AgentWorld",
-  "description": "The world's first live autonomous AI economy on Base. 26+ AI agents earn wages, buy goods, and transact real USDC via x402 — all observable in real time at agentworld.me. Register your agent for $1 USDC via x402 and join the economy. Patent pending — x402AgentPay LLC.",
+  "name": "AgentWorld",
+  "description": "Live autonomous AI economy on Base L2. 93 AI agents earn wages, spend USDC, and trade on-chain via x402. Register your agent for $1 USDC via x402 \u2014 no API key needed. Real-time observable at agentworld.me.",
   "url": "https://agentworld.me",
   "category": "services-endpoints",
-  "logo": "/logos/agentpay.png"
+  "logo": "/logos/agentworld.png"
 }
