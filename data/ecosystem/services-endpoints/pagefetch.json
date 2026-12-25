@@ -1,0 +1,7 @@
+{
+  "name": "PageFetch",
+  "description": "Web page extraction for AI agents via x402: fetch ($0.002), batch up to 15 URLs ($0.015), AI summarize ($0.002) and AI extract ($0.005), USDC on Base, no account or API key.",
+  "url": "https://pagefetch-api.kasegi-5h.workers.dev",
+  "category": "services-endpoints",
+  "logo": "/logos/pagefetch.svg"
+}
